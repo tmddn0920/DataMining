@@ -1,0 +1,379 @@
+{
+  "source": "https://ubi29.informatik.uni-siegen.de/usi/data_wesad.html",
+  "download_url": "https://uni-siegen.sciebo.de/s/HGdUkoNlW1Ub0Gx/download",
+  "download_date_kst": "2026-12-03",
+  "archive_bytes": 2249444501,
+  "uncompressed_bytes": 17578304666,
+  "sha256": "5e15d2606adf16d819ba535c1786d92e94bae5ff5392f7ae01fb63f9938fd71c",
+  "crc_verified_during_extraction": true,
+  "entries": [
+    {
+      "path": "WESAD/",
+      "bytes": 0
+    },
+    {
+      "path": "WESAD/S10/",
+      "bytes": 0
+    },
+    {
+      "path": "WESAD/S10/S10.pkl",
+      "bytes": 867178991
+    },
+    {
+      "path": "WESAD/S10/S10_E4_Data.zip",
+      "bytes": 1445856
+    },
+    {
+      "path": "WESAD/S10/S10_quest.csv",
+      "bytes": 1076
+    },
+    {
+      "path": "WESAD/S10/S10_readme.txt",
+      "bytes": 374
+    },
+    {
+      "path": "WESAD/S10/S10_respiban.txt",
+      "bytes": 234434035
+    },
+    {
+      "path": "WESAD/S11/",
+      "bytes": 0
+    },
+    {
+      "path": "WESAD/S11/S11.pkl",
+      "bytes": 831090213
+    },
+    {
+      "path": "WESAD/S11/S11_E4_Data.zip",
+      "bytes": 1466092
+    },
+    {
+      "path": "WESAD/S11/S11_quest.csv",
+      "bytes": 1077
+    },
+    {
+      "path": "WESAD/S11/S11_readme.txt",
+      "bytes": 377
+    },
+    {
+      "path": "WESAD/S11/S11_respiban.txt",
+      "bytes": 226221812
+    },
+    {
+      "path": "WESAD/S13/",
+      "bytes": 0
+    },
+    {
+      "path": "WESAD/S13/S13.pkl",
+      "bytes": 885309681
+    },
+    {
+      "path": "WESAD/S13/S13_E4_Data.zip",
+      "bytes": 1679974
+    },
+    {
+      "path": "WESAD/S13/S13_quest.csv",
+      "bytes": 1076
+    },
+    {
+      "path": "WESAD/S13/S13_readme.txt",
+      "bytes": 374
+    },
+    {
+      "path": "WESAD/S13/S13_respiban.txt",
+      "bytes": 236386815
+    },
+    {
+      "path": "WESAD/S14/",
+      "bytes": 0
+    },
+    {
+      "path": "WESAD/S14/S14.pkl",
+      "bytes": 881137147
+    },
+    {
+      "path": "WESAD/S14/S14_E4_Data.zip",
+      "bytes": 1612607
+    },
+    {
+      "path": "WESAD/S14/S14_quest.csv",
+      "bytes": 1074
+    },
+    {
+      "path": "WESAD/S14/S14_readme.txt",
+      "bytes": 374
+    },
+    {
+      "path": "WESAD/S14/S14_respiban.txt",
+      "bytes": 236917964
+    },
+    {
+      "path": "WESAD/S15/",
+      "bytes": 0
+    },
+    {
+      "path": "WESAD/S15/S15.pkl",
+      "bytes": 827715045
+    },
+    {
+      "path": "WESAD/S15/S15_E4_Data.zip",
+      "bytes": 1448998
+    },
+    {
+      "path": "WESAD/S15/S15_quest.csv",
+      "bytes": 1072
+    },
+    {
+      "path": "WESAD/S15/S15_readme.txt",
+      "bytes": 450
+    },
+    {
+      "path": "WESAD/S15/S15_respiban.txt",
+      "bytes": 231965854
+    },
+    {
+      "path": "WESAD/S16/",
+      "bytes": 0
+    },
+    {
+      "path": "WESAD/S16/S16.pkl",
+      "bytes": 898980304
+    },
+    {
+      "path": "WESAD/S16/S16_E4_Data.zip",
+      "bytes": 1522863
+    },
+    {
+      "path": "WESAD/S16/S16_quest.csv",
+      "bytes": 1071
+    },
+    {
+      "path": "WESAD/S16/S16_readme.txt",
+      "bytes": 453
+    },
+    {
+      "path": "WESAD/S16/S16_respiban.txt",
+      "bytes": 244541725
+    },
+    {
+      "path": "WESAD/S17/",
+      "bytes": 0
+    },
+    {
+      "path": "WESAD/S17/S17.pkl",
+      "bytes": 946975319
+    },
+    {
+      "path": "WESAD/S17/S17_E4_Data.zip",
+      "bytes": 1638318
+    },
+    {
+      "path": "WESAD/S17/S17_quest.csv",
+      "bytes": 1079
+    },
+    {
+      "path": "WESAD/S17/S17_readme.txt",
+      "bytes": 483
+    },
+    {
+      "path": "WESAD/S17/S17_respiban.txt",
+      "bytes": 256116651
+    },
+    {
+      "path": "WESAD/S2/",
+      "bytes": 0
+    },
+    {
+      "path": "WESAD/S2/S2.pkl",
+      "bytes": 975117737
+    },
+    {
+      "path": "WESAD/S2/S2_E4_Data.zip",
+      "bytes": 1837606
+    },
+    {
+      "path": "WESAD/S2/S2_quest.csv",
+      "bytes": 1064
+    },
+    {
+      "path": "WESAD/S2/S2_readme.txt",
+      "bytes": 481
+    },
+    {
+      "path": "WESAD/S2/S2_respiban.txt",
+      "bytes": 261272944
+    },
+    {
+      "path": "WESAD/S3/",
+      "bytes": 0
+    },
+    {
+      "path": "WESAD/S3/S3.pkl",
+      "bytes": 1031507132
+    },
+    {
+      "path": "WESAD/S3/S3_E4_Data.zip",
+      "bytes": 1657858
+    },
+    {
+      "path": "WESAD/S3/S3_quest.csv",
+      "bytes": 1077
+    },
+    {
+      "path": "WESAD/S3/S3_readme.txt",
+      "bytes": 603
+    },
+    {
+      "path": "WESAD/S3/S3_respiban.txt",
+      "bytes": 277487584
+    },
+    {
+      "path": "WESAD/S4/",
+      "bytes": 0
+    },
+    {
+      "path": "WESAD/S4/S4.pkl",
+      "bytes": 1034344388
+    },
+    {
+      "path": "WESAD/S4/S4_E4_Data.zip",
+      "bytes": 1919422
+    },
+    {
+      "path": "WESAD/S4/S4_quest.csv",
+      "bytes": 1073
+    },
+    {
+      "path": "WESAD/S4/S4_readme.txt",
+      "bytes": 374
+    },
+    {
+      "path": "WESAD/S4/S4_respiban.txt",
+      "bytes": 270065486
+    },
+    {
+      "path": "WESAD/S5/",
+      "bytes": 0
+    },
+    {
+      "path": "WESAD/S5/S5.pkl",
+      "bytes": 993435543
+    },
+    {
+      "path": "WESAD/S5/S5_E4_Data.zip",
+      "bytes": 1692377
+    },
+    {
+      "path": "WESAD/S5/S5_quest.csv",
+      "bytes": 1075
+    },
+    {
+      "path": "WESAD/S5/S5_readme.txt",
+      "bytes": 435
+    },
+    {
+      "path": "WESAD/S5/S5_respiban.txt",
+      "bytes": 268283204
+    },
+    {
+      "path": "WESAD/S6/",
+      "bytes": 0
+    },
+    {
+      "path": "WESAD/S6/S6.pkl",
+      "bytes": 1123292444
+    },
+    {
+      "path": "WESAD/S6/S6_E4_Data.zip",
+      "bytes": 1941358
+    },
+    {
+      "path": "WESAD/S6/S6_quest.csv",
+      "bytes": 1081
+    },
+    {
+      "path": "WESAD/S6/S6_readme.txt",
+      "bytes": 597
+    },
+    {
+      "path": "WESAD/S6/S6_respiban.txt",
+      "bytes": 302214775
+    },
+    {
+      "path": "WESAD/S7/",
+      "bytes": 0
+    },
+    {
+      "path": "WESAD/S7/S7.pkl",
+      "bytes": 829424437
+    },
+    {
+      "path": "WESAD/S7/S7_E4_Data.zip",
+      "bytes": 1366014
+    },
+    {
+      "path": "WESAD/S7/S7_quest.csv",
+      "bytes": 1073
+    },
+    {
+      "path": "WESAD/S7/S7_readme.txt",
+      "bytes": 375
+    },
+    {
+      "path": "WESAD/S7/S7_respiban.txt",
+      "bytes": 226035684
+    },
+    {
+      "path": "WESAD/S8/",
+      "bytes": 0
+    },
+    {
+      "path": "WESAD/S8/S8.pkl",
+      "bytes": 869469022
+    },
+    {
+      "path": "WESAD/S8/S8_E4_Data.zip",
+      "bytes": 1563152
+    },
+    {
+      "path": "WESAD/S8/S8_quest.csv",
+      "bytes": 1070
+    },
+    {
+      "path": "WESAD/S8/S8_readme.txt",
+      "bytes": 521
+    },
+    {
+      "path": "WESAD/S8/S8_respiban.txt",
+      "bytes": 233898951
+    },
+    {
+      "path": "WESAD/S9/",
+      "bytes": 0
+    },
+    {
+      "path": "WESAD/S9/S9.pkl",
+      "bytes": 832647582
+    },
+    {
+      "path": "WESAD/S9/S9_E4_Data.zip",
+      "bytes": 1385620
+    },
+    {
+      "path": "WESAD/S9/S9_quest.csv",
+      "bytes": 1073
+    },
+    {
+      "path": "WESAD/S9/S9_readme.txt",
+      "bytes": 375
+    },
+    {
+      "path": "WESAD/S9/S9_respiban.txt",
+      "bytes": 220392766
+    },
+    {
+      "path": "WESAD/wesad_readme.pdf",
+      "bytes": 242559
+    }
+  ]
+}

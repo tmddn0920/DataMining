@@ -1,0 +1,20 @@
+{
+  "sensors": ["EDA", "TEMP"],
+  "sample_rate": 4,
+  "window_seconds": 30,
+  "train_stride_seconds": 5,
+  "eval_stride_seconds": 30,
+  "train_fraction": 0.6,
+  "validation_fraction": 0.2,
+  "boundary_gap_seconds": 30,
+  "filter": "lowpass",
+  "lowpass_hz": {"EDA": 1.0, "TEMP": 0.1},
+  "max_interpolation_seconds": 0.5,
+  "threshold_quantile": 0.95,
+  "epochs": 30,
+  "patience": 5,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "latent_dim": 8,
+  "seed": 42
+}

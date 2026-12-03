@@ -1,0 +1,57 @@
+{
+  "window_seconds": 60,
+  "bin_seconds": 5,
+  "train_stride_seconds": 5,
+  "eval_stride_seconds": 15,
+  "edge_trim_seconds": 5,
+  "threshold_quantile": 0.95,
+  "max_missing_fraction_train": 0.3,
+  "max_missing_fraction_window": 0.25,
+  "epochs": 60,
+  "patience": 10,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "latent_dim": 8,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "lof_neighbors": 15,
+  "iforest_estimators": 200,
+  "ocsvm_nu": 0.05,
+  "models": [
+    "pca",
+    "lof",
+    "iforest",
+    "ocsvm",
+    "mlp",
+    "lstm",
+    "cnn"
+  ],
+  "subject_split": {
+    "train": [
+      "S2",
+      "S9",
+      "S10",
+      "S13",
+      "S6",
+      "S3",
+      "S15",
+      "S17",
+      "S14"
+    ],
+    "validation": [
+      "S8",
+      "S5",
+      "S7"
+    ],
+    "test": [
+      "S16",
+      "S4",
+      "S11"
+    ]
+  },
+  "protocol": "subject_disjoint_9_3_3",
+  "validation_early_stop_fraction": 0.5
+}

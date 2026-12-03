@@ -1,0 +1,60 @@
+{
+  "window_seconds": 60,
+  "bin_seconds": 5,
+  "train_stride_seconds": 5,
+  "eval_stride_seconds": 15,
+  "edge_trim_seconds": 5,
+  "threshold_quantile": 0.95,
+  "max_missing_fraction_train": 0.3,
+  "max_missing_fraction_window": 0.25,
+  "epochs": 30,
+  "patience": 6,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "latent_dim": 32,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "lof_neighbors": 15,
+  "iforest_estimators": 200,
+  "ocsvm_nu": 0.05,
+  "models": [
+    "pca",
+    "lof",
+    "iforest",
+    "ocsvm",
+    "mlp",
+    "lstm",
+    "cnn"
+  ],
+  "subject_split": {
+    "train": [
+      "S2",
+      "S9",
+      "S10",
+      "S13",
+      "S6",
+      "S3",
+      "S15",
+      "S17",
+      "S14"
+    ],
+    "validation": [
+      "S8",
+      "S5",
+      "S7"
+    ],
+    "test": [
+      "S16",
+      "S4",
+      "S11"
+    ]
+  },
+  "protocol": "exploratory_raw_waveform_cnn",
+  "validation_early_stop_fraction": 0.5,
+  "model": "raw_cnn",
+  "comparison_plan": "results/subject_cv5_v2/plan.json",
+  "notes": "Fixed before new model results. Existing test results already inspected. Same-window paired comparison, sensor-balanced masked MSE, no hyperparameter search."
+}
